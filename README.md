@@ -2,7 +2,7 @@
 
 Instaladores e executáveis oficiais para Windows x64 e Linux x86_64. O código da aplicação é mantido em um repositório privado.
 
-A versão 0.8.2 corrige a falha de conexão no Linux que fazia o teste pelo túnel expirar em rotas com limite menor de tamanho de pacote. Ela inclui a correção da 0.8.1 para o acesso às credenciais no Windows. Feche completamente o Discord e execute novamente o instalador abaixo para atualizar. A atualização preserva os dados já configurados.
+A versão 0.8.3 adiciona o menu interativo no terminal e o aviso de nova versão disponível, com atualização pelo próprio menu. O botão de fechar nos avisos de falha do Discord também chega nesta versão. A correção da 0.8.2 no tamanho de pacote do túnel Linux e a da 0.8.1 nas credenciais do Windows continuam incluídas. Feche completamente o Discord e execute novamente o instalador abaixo para atualizar. A atualização preserva os dados já configurados.
 
 ## Linux
 
@@ -14,9 +14,12 @@ bash -o pipefail -c 'curl -fsSL https://raw.githubusercontent.com/sulistta/unblo
 
 O pacote inclui OpenVPN estático e verifica SHA-256 antes de instalar. Não instala OpenVPN ou iproute2 pelo gerenciador de pacotes. Autorize a janela do desktop uma vez. Requer kernel 5.3+, TUN nativo, systemd, polkit/pkexec, curl e tar. Desktop oficial do Discord; Flatpak, Snap, WSL e outras arquiteturas não são atendidos por este pacote.
 
+Depois de instalar, execute `unblock-2` sem argumentos para abrir o menu interativo. Ele mostra o estado da conexão, avisa quando há uma versão nova e permite atualizar, reinstalar a integração, trocar os dados OpenVPN e remover o Unblock DC. Os comandos abaixo continuam disponíveis para scripts:
+
 ```sh
+~/.local/bin/unblock-2            # menu interativo
 ~/.local/bin/unblock-2 configure # trocar os dados OpenVPN; depois reabrir o Discord
-~/.local/bin/unblock-2 status
+~/.local/bin/unblock-2 status    # estado em JSON
 # Encerre completamente o Discord antes de remover:
 ~/.local/bin/unblock-2 remove
 ```

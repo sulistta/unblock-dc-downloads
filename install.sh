@@ -71,4 +71,4 @@ for previous in "$packages"/*; do
     rm -rf -- "$previous"
 done
 printf '\nInstalação concluída. Abra o Discord; a conexão será automática.\n'
-printf 'Status: %s/.local/bin/unblock-2 status\nRemover: %s/.local/bin/unblock-2 remove\n' "$HOME" "$HOME"
+printf 'Menu: %s/.local/bin/unblock-2 (status, reinstalação e remoção)\n' "$HOME"

@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "version": "0.8.2",
+  "version": "0.8.3",
   "windows_x64": {
-    "url": "https://github.com/sulistta/unblock-dc-downloads/releases/download/v0.8.2/unblock-2-windows-x64.zip",
-    "sha256": "edcbf26ed6c7ac1ceaad36e29362cfdb3399c6936d8c1c7f73549673eb902ff2"
+    "url": "https://github.com/sulistta/unblock-dc-downloads/releases/download/v0.8.3/unblock-2-windows-x64.zip",
+    "sha256": "a6536f7b6735b75b96abb1fc2da9a2db7afc6a78f81256360f1075a3444e1ad5"
   },
   "linux_x86_64": {
-    "url": "https://github.com/sulistta/unblock-dc-downloads/releases/download/v0.8.2/unblock-2-linux-x86_64.tar.gz",
-    "sha256": "cd98bef6fa46659bcb6a29bce36988d89435dff2a9c3a4758026e69462881528"
+    "url": "https://github.com/sulistta/unblock-dc-downloads/releases/download/v0.8.3/unblock-2-linux-x86_64.tar.gz",
+    "sha256": "052134a2c0b62507e5c08b5cea8b6e0adfb63f49c06e6bf887cf4d11c4accdf2"
   }
 }

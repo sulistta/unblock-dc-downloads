@@ -90,6 +90,7 @@ function Install-UnblockDc {
         catch { if (Test-Path -LiteralPath $backup) { [IO.Directory]::Move($backup, $bin) }; throw }
         if (Test-Path -LiteralPath $backup) { Remove-Item -LiteralPath $backup -Recurse -Force }
         Write-Host 'Instalacao concluida. Abra o Discord; a conexao sera automatica.'
+        Write-Host 'Menu: & "$env:LOCALAPPDATA\unblock-2\bin\unblock-2.exe" (status, reinstalacao e remocao)'
     } finally {
         [Net.ServicePointManager]::SecurityProtocol = $tls
         foreach ($path in @($directory,$staged)) { if (Test-Path -LiteralPath $path) { Remove-Item -LiteralPath $path -Recurse -Force } }
